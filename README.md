@@ -86,7 +86,7 @@ Once the setup is complete, you can access Neo4j through:
 # 2. Interactive Dashboard for Further Infrastructure Analysis (Streamlit)
 To support large-scale analysis of computational infrastructure usage in scientific research, we developed an interactive web-based dashboard using Streamlit. The dashboard provides visual analytics across multiple dimensions, including hardware, software, cloud platforms, collaboration networks, and research topics. It enables exploration of entity-level trends such as GPU and memory configurations, cloud service adoption, institutional collaborations, and topic-wise usage patterns, facilitating a comprehensive understanding of infrastructure usage in the research ecosystem. 
 
-Here the URL: [https://app-data-analysis-hfphssdxfnqy8dzvugamzs.streamlit.app/](https://app-data-analysis-6vuaylmux3jbbvyb6tgmcx.streamlit.app/)
+Here the URL: [https://app-data-analysis-main-mwrxy8gvapszesnqpsvsag.streamlit.app/](https://app-data-analysis-main-mwrxy8gvapszesnqpsvsag.streamlit.app/)
 #### 1. Geographic Analysis
 #### 2. Organizational Insights
 #### 3. Publication Metrics
